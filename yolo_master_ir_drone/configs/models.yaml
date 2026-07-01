@@ -1,0 +1,19 @@
+# Model registry for quick backend switching.
+# Use --model <key> in train/infer scripts; paths are relative to repo root.
+
+models:
+  yolo_master:
+    description: YOLO-Master-EsMoE-N (default, existing pipeline)
+    pretrained: weights/YOLO-Master-EsMoE-N.pt
+    default_run_name: ir_drone_1class
+    infer_test_dir: runs/infer_test
+    prefer_fixed_weights: true
+
+  yolov5:
+    description: Ultralytics YOLOv5u nano (yolov5nu.pt)
+    pretrained: weights/yolov5nu.pt
+    default_run_name: ir_drone_yolov5
+    infer_test_dir: runs/infer_test_yolov5
+    prefer_fixed_weights: false
+
+default_model: yolo_master

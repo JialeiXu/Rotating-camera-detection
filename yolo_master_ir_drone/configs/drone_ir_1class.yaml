@@ -1,0 +1,6 @@
+path: /home/xujl/nvme_workspace/project/detection_something/yolo_master_ir_drone/data
+train: images/train
+val: images/val
+nc: 1
+names:
+  0: drone

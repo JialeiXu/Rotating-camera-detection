@@ -1,0 +1,4 @@
+-r requirements.txt
+peft>=0.11.0
+polars>=0.20.0
+ultralytics-thop>=2.0.18

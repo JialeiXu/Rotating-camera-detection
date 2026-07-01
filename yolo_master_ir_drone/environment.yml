@@ -1,0 +1,19 @@
+name: yolo
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.4
+  - pyyaml
+  - pip:
+      - -r requirements.txt
+      - peft>=0.11.0
+      - polars>=0.20.0
+      - ultralytics-thop>=2.0.18

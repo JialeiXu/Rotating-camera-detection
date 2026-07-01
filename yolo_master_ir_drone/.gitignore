@@ -1,0 +1,7 @@
+data/images/
+data/labels/
+runs/
+weights/*.pt
+third_party/YOLO-Master/
+__pycache__/
+*.pyc
